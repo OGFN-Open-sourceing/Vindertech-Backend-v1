@@ -1,0 +1,111 @@
+{
+  "events": [
+    {
+      "gameId": "Fortnite",
+      "eventId": "VictoryCupSolo",
+      "displayDataId": "VictoryCupSolo",
+      "regions": ["EU"],
+      "regionMappings": {},
+      "platforms": ["XboxOneGDK","PS4","XboxOne","XSX","Android","PS5","Switch","Windows"],
+      "platformMappings": {},
+      "announcementTime": "2026-02-20T00:00:00.000Z",
+      "beginTime": "2026-02-20T00:00:00.000Z",
+      "endTime": "2026-12-31T23:59:59.000Z",
+      "metadata": {"TrackedStats":["PLACEMENT_STAT_INDEX","TEAM_ELIMS_STAT_INDEX","MATCH_PLAYED_STAT"],"minimumAccountLevel":0},
+      "eventWindows": [{"eventWindowId":"VictoryCupSolo_Event1","eventTemplateId":"EventTemplate_VictoryCupSolo","countdownBeginTime":"2026-02-20T00:00:00.000Z","beginTime":"2026-02-20T00:00:00.000Z","endTime":"2026-12-31T23:59:59.000Z","round":1,"payoutDelay":0,"isTBD":false,"canLiveSpectate":true,"scoreLocations":[{"scoreMode":"persistent","scoreId":"ReloadPoints"}],"visibility":"unlocked","requireAllTokens":[],"requireAnyTokens":[],"requireNoneTokensCaller":[],"requireAllTokensCaller":[],"requireAnyTokensCaller":["ARENA_S24_Division8","ARENA_S24_Division9","ARENA_S24_Division10"],"additionalRequirements":[],"teammateEligibility":"all","metadata":{"ServerReplays":true,"RoundType":"Qualifiers"},"eventData":{"playlistId":"Playlist_Showdown_Solo"}}]
+    },
+    {
+      "gameId": "Fortnite",
+      "eventId": "LateGameCupDuos",
+      "displayDataId": "LateGameCupDuos",
+      "regions": ["EU"],
+      "regionMappings": {},
+      "platforms": ["XboxOneGDK","PS4","XboxOne","XSX","Android","PS5","Switch","Windows"],
+      "platformMappings": {},
+      "announcementTime": "2026-02-20T00:00:00.000Z",
+      "beginTime": "2026-02-20T00:00:00.000Z",
+      "endTime": "2026-12-31T23:59:59.000Z",
+      "metadata": {"TrackedStats":["PLACEMENT_STAT_INDEX","TEAM_ELIMS_STAT_INDEX","MATCH_PLAYED_STAT"],"minimumAccountLevel":0},
+      "eventWindows": [{"eventWindowId":"LateGameCupDuos_Event1","eventTemplateId":"EventTemplate_LateGameCupDuos","countdownBeginTime":"2026-02-20T00:00:00.000Z","beginTime":"2026-02-20T00:00:00.000Z","endTime":"2026-12-31T23:59:59.000Z","round":1,"payoutDelay":0,"isTBD":false,"canLiveSpectate":true,"scoreLocations":[{"scoreMode":"persistent","scoreId":"ReloadPoints"}],"visibility":"unlocked","requireAllTokens":[],"requireAnyTokens":[],"requireNoneTokensCaller":[],"requireAllTokensCaller":[],"requireAnyTokensCaller":["ARENA_S24_Division5","ARENA_S24_Division6","ARENA_S24_Division7","ARENA_S24_Division8","ARENA_S24_Division9","ARENA_S24_Division10"],"additionalRequirements":[],"teammateEligibility":"all","metadata":{"ServerReplays":true,"RoundType":"Qualifiers"},"eventData":{"playlistId":"Playlist_Showdown_Duos"}}]
+    },
+    {
+      "gameId": "Fortnite",
+      "eventId": "AlphaTestTournament",
+      "displayDataId": "AlphaTestTournament",
+      "regions": ["EU"],
+      "regionMappings": {},
+      "platforms": ["XboxOneGDK","PS4","XboxOne","XSX","Android","PS5","Switch","Windows"],
+      "platformMappings": {},
+      "announcementTime": "2026-02-20T00:00:00.000Z",
+      "beginTime": "2026-02-20T00:00:00.000Z",
+      "endTime": "2026-12-31T23:59:59.000Z",
+      "metadata": {"TrackedStats":["PLACEMENT_STAT_INDEX","TEAM_ELIMS_STAT_INDEX","MATCH_PLAYED_STAT"],"minimumAccountLevel":0},
+      "eventWindows": [{"eventWindowId":"AlphaTestTournament_Event1","eventTemplateId":"EventTemplate_AlphaTestTournament","countdownBeginTime":"2026-02-20T00:00:00.000Z","beginTime":"2026-02-20T00:00:00.000Z","endTime":"2026-12-31T23:59:59.000Z","round":1,"payoutDelay":0,"isTBD":false,"canLiveSpectate":true,"scoreLocations":[{"scoreMode":"persistent","scoreId":"ReloadPoints"}],"visibility":"unlocked","requireAllTokens":[],"requireAnyTokens":[],"requireNoneTokensCaller":[],"requireAllTokensCaller":[],"requireAnyTokensCaller":["ARENA_S24_Division2","ARENA_S24_Division3","ARENA_S24_Division4","ARENA_S24_Division5","ARENA_S24_Division6","ARENA_S24_Division7","ARENA_S24_Division8","ARENA_S24_Division9","ARENA_S24_Division10"],"additionalRequirements":[],"teammateEligibility":"all","metadata":{"ServerReplays":true,"RoundType":"Qualifiers"},"eventData":{"playlistId":"Playlist_Showdown_Solo"}}]
+    },
+    {
+      "gameId": "Fortnite",
+      "eventId": "LateGameTriosPerformanceCup",
+      "displayDataId": "LateGameTriosPerformanceCup",
+      "regions": ["EU"],
+      "regionMappings": {},
+      "platforms": ["XboxOneGDK","PS4","XboxOne","XSX","Android","PS5","Switch","Windows"],
+      "platformMappings": {},
+      "announcementTime": "2026-02-20T00:00:00.000Z",
+      "beginTime": "2026-02-20T00:00:00.000Z",
+      "endTime": "2026-12-31T23:59:59.000Z",
+      "metadata": {"TrackedStats":["PLACEMENT_STAT_INDEX","TEAM_ELIMS_STAT_INDEX","MATCH_PLAYED_STAT"],"minimumAccountLevel":0},
+      "eventWindows": [{"eventWindowId":"LateGameTriosPerformanceCup_Event1","eventTemplateId":"EventTemplate_LateGameTriosPerformanceCup","countdownBeginTime":"2026-02-20T00:00:00.000Z","beginTime":"2026-02-20T00:00:00.000Z","endTime":"2026-12-31T23:59:59.000Z","round":1,"payoutDelay":0,"isTBD":false,"canLiveSpectate":true,"scoreLocations":[{"scoreMode":"persistent","scoreId":"ReloadPoints"}],"visibility":"unlocked","requireAllTokens":[],"requireAnyTokens":[],"requireNoneTokensCaller":[],"requireAllTokensCaller":[],"requireAnyTokensCaller":["ARENA_S24_Division2","ARENA_S24_Division3","ARENA_S24_Division4","ARENA_S24_Division5","ARENA_S24_Division6","ARENA_S24_Division7","ARENA_S24_Division8","ARENA_S24_Division9","ARENA_S24_Division10"],"additionalRequirements":[],"teammateEligibility":"all","metadata":{"ServerReplays":true,"RoundType":"Qualifiers"},"eventData":{"playlistId":"Playlist_Showdown_Trios"}}]
+    },
+    {
+      "gameId": "Fortnite",
+      "eventId": "FNCSSolo",
+      "displayDataId": "FNCSSolo",
+      "regions": ["EU"],
+      "regionMappings": {},
+      "platforms": ["XboxOneGDK","PS4","XboxOne","XSX","Android","PS5","Switch","Windows"],
+      "platformMappings": {},
+      "announcementTime": "2026-02-20T00:00:00.000Z",
+      "beginTime": "2026-02-20T00:00:00.000Z",
+      "endTime": "2026-12-31T23:59:59.000Z",
+      "metadata": {"TrackedStats":["PLACEMENT_STAT_INDEX","TEAM_ELIMS_STAT_INDEX","MATCH_PLAYED_STAT"],"minimumAccountLevel":0},
+      "eventWindows": [{"eventWindowId":"FNCSSolo_Event1","eventTemplateId":"EventTemplate_FNCSSolo","countdownBeginTime":"2026-02-20T00:00:00.000Z","beginTime":"2026-02-20T00:00:00.000Z","endTime":"2026-12-31T23:59:59.000Z","round":1,"payoutDelay":0,"isTBD":false,"canLiveSpectate":true,"scoreLocations":[{"scoreMode":"persistent","scoreId":"ReloadPoints"}],"visibility":"unlocked","requireAllTokens":[],"requireAnyTokens":[],"requireNoneTokensCaller":[],"requireAllTokensCaller":[],"requireAnyTokensCaller":["ARENA_S24_Division8","ARENA_S24_Division9","ARENA_S24_Division10"],"additionalRequirements":[],"teammateEligibility":"all","metadata":{"ServerReplays":true,"RoundType":"Qualifiers"},"eventData":{"playlistId":"Playlist_Showdown_Solo"}}]
+    },
+    {
+      "gameId": "Fortnite",
+      "eventId": "FNCSDuos",
+      "displayDataId": "FNCSDuos",
+      "regions": ["EU"],
+      "regionMappings": {},
+      "platforms": ["XboxOneGDK","PS4","XboxOne","XSX","Android","PS5","Switch","Windows"],
+      "platformMappings": {},
+      "announcementTime": "2026-02-20T00:00:00.000Z",
+      "beginTime": "2026-02-20T00:00:00.000Z",
+      "endTime": "2026-12-31T23:59:59.000Z",
+      "metadata": {"TrackedStats":["PLACEMENT_STAT_INDEX","TEAM_ELIMS_STAT_INDEX","MATCH_PLAYED_STAT"],"minimumAccountLevel":0},
+      "eventWindows": [{"eventWindowId":"FNCSDuos_Event1","eventTemplateId":"EventTemplate_FNCSDuos","countdownBeginTime":"2026-02-20T00:00:00.000Z","beginTime":"2026-02-20T00:00:00.000Z","endTime":"2026-12-31T23:59:59.000Z","round":1,"payoutDelay":0,"isTBD":false,"canLiveSpectate":true,"scoreLocations":[{"scoreMode":"persistent","scoreId":"ReloadPoints"}],"visibility":"unlocked","requireAllTokens":[],"requireAnyTokens":[],"requireNoneTokensCaller":[],"requireAllTokensCaller":[],"requireAnyTokensCaller":["ARENA_S24_Division8","ARENA_S24_Division9","ARENA_S24_Division10"],"additionalRequirements":[],"teammateEligibility":"all","metadata":{"ServerReplays":true,"RoundType":"Qualifiers"},"eventData":{"playlistId":"Playlist_Showdown_Duos"}}]
+    },
+    {
+      "gameId": "Fortnite",
+      "eventId": "FNCSTrios",
+      "displayDataId": "FNCSTrios",
+      "regions": ["EU"],
+      "regionMappings": {},
+      "platforms": ["XboxOneGDK","PS4","XboxOne","XSX","Android","PS5","Switch","Windows"],
+      "platformMappings": {},
+      "announcementTime": "2026-02-20T00:00:00.000Z",
+      "beginTime": "2026-02-20T00:00:00.000Z",
+      "endTime": "2026-12-31T23:59:59.000Z",
+      "metadata": {"TrackedStats":["PLACEMENT_STAT_INDEX","TEAM_ELIMS_STAT_INDEX","MATCH_PLAYED_STAT"],"minimumAccountLevel":0},
+      "eventWindows": [{"eventWindowId":"FNCSTrios_Event1","eventTemplateId":"EventTemplate_FNCSTrios","countdownBeginTime":"2026-02-20T00:00:00.000Z","beginTime":"2026-02-20T00:00:00.000Z","endTime":"2026-12-31T23:59:59.000Z","round":1,"payoutDelay":0,"isTBD":false,"canLiveSpectate":true,"scoreLocations":[{"scoreMode":"persistent","scoreId":"ReloadPoints"}],"visibility":"unlocked","requireAllTokens":[],"requireAnyTokens":[],"requireNoneTokensCaller":[],"requireAllTokensCaller":[],"requireAnyTokensCaller":["ARENA_S24_Division8","ARENA_S24_Division9","ARENA_S24_Division10"],"additionalRequirements":[],"teammateEligibility":"all","metadata":{"ServerReplays":true,"RoundType":"Qualifiers"},"eventData":{"playlistId":"Playlist_Showdown_Trios"}}]
+    }
+  ],
+  "templates": [
+    {"eventTemplateId":"EventTemplate_VictoryCupSolo","gameId":"Fortnite","matchCap":10,"persistentScoreId":"ReloadPoints","playlistId":"Playlist_Showdown_Solo","scoringRules":[{"matchRule":"lte","rewardTiers":[{"keyValue":1,"multiplicative":false,"pointsEarned":30},{"keyValue":2,"multiplicative":false,"pointsEarned":5},{"keyValue":3,"multiplicative":false,"pointsEarned":3},{"keyValue":5,"multiplicative":false,"pointsEarned":3},{"keyValue":10,"multiplicative":false,"pointsEarned":2}],"trackedStat":"PLACEMENT_STAT_INDEX"},{"matchRule":"gte","rewardTiers":[{"keyValue":1,"multiplicative":true,"pointsEarned":1}],"trackedStat":"TEAM_ELIMS_STAT_INDEX"}]},
+    {"eventTemplateId":"EventTemplate_LateGameCupDuos","gameId":"Fortnite","matchCap":10,"persistentScoreId":"ReloadPoints","playlistId":"Playlist_Showdown_Duos","scoringRules":[{"matchRule":"lte","rewardTiers":[{"keyValue":1,"multiplicative":false,"pointsEarned":30},{"keyValue":2,"multiplicative":false,"pointsEarned":5},{"keyValue":3,"multiplicative":false,"pointsEarned":3},{"keyValue":5,"multiplicative":false,"pointsEarned":3},{"keyValue":10,"multiplicative":false,"pointsEarned":2}],"trackedStat":"PLACEMENT_STAT_INDEX"},{"matchRule":"gte","rewardTiers":[{"keyValue":1,"multiplicative":true,"pointsEarned":1}],"trackedStat":"TEAM_ELIMS_STAT_INDEX"}]},
+    {"eventTemplateId":"EventTemplate_AlphaTestTournament","gameId":"Fortnite","matchCap":10,"persistentScoreId":"ReloadPoints","playlistId":"Playlist_Showdown_Solo","scoringRules":[{"matchRule":"lte","rewardTiers":[{"keyValue":1,"multiplicative":false,"pointsEarned":30},{"keyValue":2,"multiplicative":false,"pointsEarned":5},{"keyValue":3,"multiplicative":false,"pointsEarned":3},{"keyValue":5,"multiplicative":false,"pointsEarned":3},{"keyValue":10,"multiplicative":false,"pointsEarned":2}],"trackedStat":"PLACEMENT_STAT_INDEX"},{"matchRule":"gte","rewardTiers":[{"keyValue":1,"multiplicative":true,"pointsEarned":1}],"trackedStat":"TEAM_ELIMS_STAT_INDEX"}]},
+    {"eventTemplateId":"EventTemplate_LateGameTriosPerformanceCup","gameId":"Fortnite","matchCap":10,"persistentScoreId":"ReloadPoints","playlistId":"Playlist_Showdown_Trios","scoringRules":[{"matchRule":"lte","rewardTiers":[{"keyValue":1,"multiplicative":false,"pointsEarned":30},{"keyValue":2,"multiplicative":false,"pointsEarned":5},{"keyValue":3,"multiplicative":false,"pointsEarned":3},{"keyValue":5,"multiplicative":false,"pointsEarned":3},{"keyValue":10,"multiplicative":false,"pointsEarned":2}],"trackedStat":"PLACEMENT_STAT_INDEX"},{"matchRule":"gte","rewardTiers":[{"keyValue":1,"multiplicative":true,"pointsEarned":1}],"trackedStat":"TEAM_ELIMS_STAT_INDEX"}]},
+    {"eventTemplateId":"EventTemplate_FNCSSolo","gameId":"Fortnite","matchCap":10,"persistentScoreId":"ReloadPoints","playlistId":"Playlist_Showdown_Solo","scoringRules":[{"matchRule":"lte","rewardTiers":[{"keyValue":1,"multiplicative":false,"pointsEarned":30},{"keyValue":2,"multiplicative":false,"pointsEarned":5},{"keyValue":3,"multiplicative":false,"pointsEarned":3},{"keyValue":5,"multiplicative":false,"pointsEarned":3},{"keyValue":10,"multiplicative":false,"pointsEarned":2}],"trackedStat":"PLACEMENT_STAT_INDEX"},{"matchRule":"gte","rewardTiers":[{"keyValue":1,"multiplicative":true,"pointsEarned":1}],"trackedStat":"TEAM_ELIMS_STAT_INDEX"}]},
+    {"eventTemplateId":"EventTemplate_FNCSDuos","gameId":"Fortnite","matchCap":10,"persistentScoreId":"ReloadPoints","playlistId":"Playlist_Showdown_Duos","scoringRules":[{"matchRule":"lte","rewardTiers":[{"keyValue":1,"multiplicative":false,"pointsEarned":30},{"keyValue":2,"multiplicative":false,"pointsEarned":5},{"keyValue":3,"multiplicative":false,"pointsEarned":3},{"keyValue":5,"multiplicative":false,"pointsEarned":3},{"keyValue":10,"multiplicative":false,"pointsEarned":2}],"trackedStat":"PLACEMENT_STAT_INDEX"},{"matchRule":"gte","rewardTiers":[{"keyValue":1,"multiplicative":true,"pointsEarned":1}],"trackedStat":"TEAM_ELIMS_STAT_INDEX"}]},
+    {"eventTemplateId":"EventTemplate_FNCSTrios","gameId":"Fortnite","matchCap":10,"persistentScoreId":"ReloadPoints","playlistId":"Playlist_Showdown_Trios","scoringRules":[{"matchRule":"lte","rewardTiers":[{"keyValue":1,"multiplicative":false,"pointsEarned":30},{"keyValue":2,"multiplicative":false,"pointsEarned":5},{"keyValue":3,"multiplicative":false,"pointsEarned":3},{"keyValue":5,"multiplicative":false,"pointsEarned":3},{"keyValue":10,"multiplicative":false,"pointsEarned":2}],"trackedStat":"PLACEMENT_STAT_INDEX"},{"matchRule":"gte","rewardTiers":[{"keyValue":1,"multiplicative":true,"pointsEarned":1}],"trackedStat":"TEAM_ELIMS_STAT_INDEX"}]}
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "//": "BR Item Shop Config",
+  "daily1": {
+      "itemGrants": ["AthenaGlider:Umbrella_Season_09","AthenaGlider:FounderUmbrella","AthenaGlider:Umbrella_Season_05","AthenaGlider:Umbrella_Snowflake","AthenaGlider:Umbrella_AssassinSuit","AthenaGlider:Umbrella_Season_12","AthenaGlider:Umbrella_Daybreak","AthenaGlider:Umbrella_Lettuce"],
+      "price": 0
+  },
+  "daily2": {
+      "itemGrants": ["AthenaCharacter:CID_503_Athena_Commando_F_TacticalWoodlandFuture","AthenaPickaxe:Pickaxe_ID_044_TacticalUrbanHammer"],
+      "price": 1500
+  },
+  "daily3": {
+      "itemGrants": ["AthenaPickaxe:Pickaxe_RenegadeRaider_Spark"],
+      "price": 0
+  },
+  "daily4": {
+      "itemGrants": ["AthenaPickaxe:Pickaxe_ID_804_FNCSS20Male"],
+      "price": 1200
+  },
+  "daily5": {
+      "itemGrants": ["AthenaPickaxe:Pickaxe_ID_376_FNCS"],
+      "price": 10000
+  },
+  "daily6": {
+      "itemGrants": ["AthenaPickaxe:Pickaxe_ID_810_RebirthSoldierFreshMale","AthenaPickaxe:Pickaxe_ID_475_ChOnePickaxe"],
+      "price": 0
+  },
+  "daily7": {
+      "itemGrants": ["AthenaPickaxe:Pickaxe_KeyTracker","AthenaCharacter:Character_KeyTracker","Athenabackpack:Backpack_KeyTracker"],
+      "price": 600
+  },
+  "featured1": {
+      "itemGrants": ["AthenaCharacter:Character_ReconExpert_FNCS","AthenaCharacter:Character_Dummy_FNCS"],
+      "price": 1400
+  },
+  "featured2": {
+      "itemGrants": ["AthenaCharacter:CID_828_Athena_Commando_F_Valet","AthenaPickaxe:Pickaxe_ID_179_StarWand","AthenaGlider:Glider_Warthog"],
+      "price": 1200
+  },
+  "featured3": {
+      "itemGrants": ["AthenaCharacter:CID_A_138_Athena_Commando_F_Foray_YQPB0"],
+      "price": 600
+  },
+  "featured4": {
+      "itemGrants": ["AthenaCharacter:CID_A_139_Athena_Commando_M_Foray_SD8AA"],
+      "price": 1200
+  },
+  "featured5": {
+      "itemGrants": ["AthenaCharacter:Character_StallionAviator","AthenaCharacter:Character_StallionSmoke","AthenaBackpack:Backpack_StallionAviator","AthenaBackpack:Backpack_StallionSmoke"],
+      "price": 1500
+  }
+
+
+}

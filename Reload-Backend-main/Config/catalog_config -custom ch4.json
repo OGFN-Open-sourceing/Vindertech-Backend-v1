@@ -1,0 +1,35 @@
+{
+  "//": "BR Item Shop Config",
+  "daily1": {
+      "itemGrants": ["AthenaPickaxe:Pickaxe_CrowbarSleek","AthenaPickaxe:Pickaxe_ID_092_Bling","AthenaPickaxe:Pickaxe_ID_407_HeistShadow"],
+      "price": 300
+  },
+  "daily2": {
+      "itemGrants": ["AthenaCharacter:CID_135_Athena_Commando_F_Jailbird","AthenaBackpack:BID_054_JailbirdFemale"],
+      "price": 1300
+  },
+  "daily3": {
+      "itemGrants": ["AthenaMusicPack:MusicPack_189_FNCSGlobal","AthenaMusicPack:MusicPack_143_S21_FNCS","AthenaMusicPack:MusicPack_113_S18_FNCS","AthenaMusicPack:MusicPack_125_S19_FNCS","AthenaMusicPack:MusicPack_154_Invitational_Album"],
+      "price": 0
+  },
+  "daily4": {
+      "itemGrants": ["AthenaPickaxe:Pickaxe_ID_804_FNCSS20Male"],
+      "price": 1200
+  },
+  "daily5": {
+      "itemGrants": ["AthenaPickaxe:Pickaxe_ID_376_FNCS"],
+      "price": 10000
+  },
+  "daily6": {
+      "itemGrants": ["AthenaPickaxe:Pickaxe_ID_810_RebirthSoldierFreshMale","AthenaPickaxe:Pickaxe_ID_475_ChOnePickaxe"],
+      "price": 0
+  },
+  "featured1": {
+      "itemGrants": ["AthenaCharacter:Character_ReconExpert_FNCS","AthenaCharacter:Character_Dummy_FNCS"],
+      "price": 1400
+  },
+  "featured2": {
+      "itemGrants": ["AthenaCharacter:CID_828_Athena_Commando_F_Valet","AthenaPickaxe:Pickaxe_ID_179_StarWand","AthenaGlider:Glider_Warthog"],
+      "price": 1200
+  }
+}

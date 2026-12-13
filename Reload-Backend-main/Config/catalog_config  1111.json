@@ -1,0 +1,87 @@
+{
+  "//": "BR Item Shop Config",
+  "daily1": {
+    "itemGrants": ["AthenaCharacter:CID_525_Athena_Commando_F_LemonLime"],
+    "price": 1500
+  },
+  "daily2": {
+    "itemGrants": ["AthenaSkyDiveContrail:Trails_ID_019_PSBurnout"],
+    "price": 1000
+  },
+  "daily3": {
+    "itemGrants": ["AthenaBackpack:BID_030_TacticalRogue"],
+    "price": 400
+  },
+  "daily4": {
+    "itemGrants": ["AthenaBackpack:BID_344_CubeWildCard"],
+    "price": 400
+  },
+  "daily5": {
+    "itemGrants": ["AthenaCharacter:CID_441_Athena_Commando_F_CyberScavengerBlue"],
+    "price": 1500
+  },
+  "daily6": {
+    "itemGrants": ["AthenaCharacter:CID_200_Athena_Commando_M_DarkPaintballer"],
+    "price": 1500
+  },
+  "daily7": {
+    "itemGrants": ["HomebaseBannerIcon:BannerToken_071_S15_SpaceFighter"],
+    "price": 1000
+  },
+  "daily8": {
+    "itemGrants": ["HomebaseBannerIcon:BannerToken_TBD_S13_SpraySweater"],
+    "price": 1000
+  },
+  "daily9": {
+    "itemGrants": ["AthenaCharacter:CID_038_Athena_Commando_M_Disco"],
+    "price": 1500
+  },
+  "daily10": {
+    "itemGrants": ["HomebaseBannerIcon:BannerToken_013_S11_ToxicMask"],
+    "price": 1000
+  },
+  "featured1": {
+    "itemGrants": ["AthenaBackpack:Backpack_CajunTaco_Bass"],
+    "price": 400
+  },
+  "featured2": {
+    "itemGrants": ["AthenaCharacter:CID_416_Athena_Commando_M_AssassinSuit"],
+    "price": 1500
+  },
+  "featured3": {
+    "itemGrants": ["AthenaCharacter:CID_NPC_Athena_Commando_M_Realm"],
+    "price": 1500
+  },
+  "featured4": {
+    "itemGrants": ["AthenaDance:EID_Herald_NPC"],
+    "price": 600
+  },
+  "featured5": {
+    "itemGrants": ["AthenaDance:EID_CT_CapturePose_11"],
+    "price": 600
+  },
+  "featured6": {
+    "itemGrants": ["AthenaDance:EID_TorchSnuffer"],
+    "price": 600
+  },
+  "featured7": {
+    "itemGrants": ["AthenaCharacter:CID_415_Athena_Commando_F_AssassinSuit"],
+    "price": 1500
+  },
+  "featured8": {
+    "itemGrants": ["AthenaDance:EID_CT_CapturePose_07"],
+    "price": 600
+  },
+  "featured9": {
+    "itemGrants": ["AthenaCharacter:CID_294_Athena_Commando_F_RedKnightWinter"],
+    "price": 1500
+  },
+  "featured10": {
+    "itemGrants": ["AthenaDance:EID_Checkmate_Owned_Follower"],
+    "price": 600
+  },
+  "Custom1": {
+    "itemGrants": ["AthenaDance:EID_Checkmate_Owned_Follower"],
+    "price": 600
+  }
+}

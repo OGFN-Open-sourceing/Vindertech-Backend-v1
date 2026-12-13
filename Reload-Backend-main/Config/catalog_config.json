@@ -1,0 +1,51 @@
+{
+  "//": "BR Item Shop Config",
+  "daily1": {
+    "itemGrants": [
+      "AthenaDance:Spray_GlitchPunk"
+    ],
+    "price": 0
+  },
+  "daily2": {
+    "itemGrants": [
+      "AthenaItemWrap:Wrap_Citadel"
+    ],
+    "price": 300
+  },
+  "daily3": {
+    "itemGrants": [
+      "AthenaDance:Spray_ArcticIce_Talus"
+    ],
+    "price": 0
+  },
+  "daily4": {
+    "itemGrants": [
+      "AthenaDance:Spray_BasilStrong_Pickaxe"
+    ],
+    "price": 4000
+  },
+  "daily5": {
+    "itemGrants": [
+      "AthenaDance:Spray_VaultBreakers_Snake"
+    ],
+    "price": 0
+  },
+  "daily6": {
+    "itemGrants": [
+      "AthenaDance:Spray_Competitive_GuacoDrop"
+    ],
+    "price": 0
+  },
+  "featured1": {
+    "itemGrants": [
+      "AthenaDance:Spray_FindItInFortnite"
+    ],
+    "price": 0
+  },
+  "featured2": {
+    "itemGrants": [
+      "AthenaDance:Spray_Venice_Bird"
+    ],
+    "price": 0
+  }
+}
